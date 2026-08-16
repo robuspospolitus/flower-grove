@@ -2,8 +2,6 @@
 
 Flower Grove is a front-end project focused on building a clean, visually consistent user interface using modern React and SCSS.
 
-The application serves as a portfolio piece demonstrating UI implementation, component structure, and styling architecture.
-
 ## About the Project
 
 The project presents a thematic landing page centered around flowers, combining structured layout design with aesthetic presentation.
@@ -15,7 +13,7 @@ It was created to showcase:
 - reusable React component structure
 - responsive layout implementation
 
-### Tech Stack
+## Tech Stack
 
 - React - component-based architecture
 - SCSS (Sass) - modular and maintainable styling
